@@ -1,0 +1,9 @@
+ <button (click)="toggleBanner()">
+      {{ showBanner ? 'Ocultar Banner' : 'Mostrar Banner' }}
+    </button>
+    
+    <div *ngIf="showBanner" class="banner" style="margin-top: 10px; padding: 20px; background-color: #f8d7da; border-radius: 5px;">
+      <h2>Promoção Especial!</h2>
+      <p>Compre agora e ganhe descontos incríveis!</p>
+    </div>
+  
